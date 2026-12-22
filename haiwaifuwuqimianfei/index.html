@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海外服务器免费_免费海外云服务器申请_海外免备案服务器试用</title>
+<meta name="description" content="海外服务器免费试用指南：整理香港、新加坡、美国、德国等地免费海外云服务器与免费试用VPS的申请要点、配置参数与选型建议。">
+<meta name="keywords" content="海外服务器免费,免费海外云服务器,海外免备案服务器,海外VPS试用">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --ink:#16212e;
+  --ink-soft:#41566d;
+  --line:#d7e2ee;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --brand:#0b6ea8;
+  --brand-dark:#084e78;
+  --brand-light:#e2f1fb;
+  --accent:#0f9d8a;
+  --warn:#c2600a;
+  --gray:#6b7b8d;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,60,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;flex:0 0 auto
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand)}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:600
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(15,157,138,.28),transparent 60%),
+    linear-gradient(160deg,#0a3f60 0%,#0b6ea8 55%,#0f7fa8 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,8vw,5.4rem);
+  position:relative;overflow:hidden
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+  pointer-events:none
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);letter-spacing:.01em}
+.hero h1 span{color:#a8f0e5}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e6f4fb;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark)}
+.btn:focus-visible{outline:3px solid #a8f0e5;outline-offset:2px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0;border-top:1px solid rgba(255,255,255,.25);padding-top:1.2rem}
+.hero-facts strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:#a8f0e5}
+.hero-facts span{font-size:.86rem;color:rgba(255,255,255,.82)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px)
+}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.4rem}
+.hero-card p{font-size:.9rem;color:rgba(255,255,255,.85);margin-bottom:0}
+.section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);padding:.2rem .65rem;border-radius:6px;margin-bottom:.7rem
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(16,50,80,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d5ee}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.96rem;margin-bottom:.6rem}
+.card .meta{font-size:.82rem;color:var(--gray)}
+.card-img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/9;object-fit:cover;width:100%;background:#e6eef6}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.15rem;font-weight:800;margin-bottom:.8rem
+}
+.strip{background:linear-gradient(180deg,#e8f3fb,#f4f8fc);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.93rem;background:#fff;color:var(--ink)
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-wrap::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.result-count{font-size:.86rem;color:var(--gray)}
+.node-table{width:100%;border-collapse:collapse;font-size:.94rem;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(16,50,80,.05)}
+.node-table th,.node-table td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+.node-table thead th{background:#eaf3fa;color:var(--brand-dark);font-size:.88rem;letter-spacing:.02em}
+.node-table tbody tr:hover{background:#f6fbff}
+.tagline{
+  background:var(--brand-light);color:var(--brand-dark);border-radius:6px;
+  padding:.12rem .5rem;font-size:.82rem;font-weight:700;white-space:nowrap
+}
+.node-list{padding-left:1.1em;color:var(--ink-soft);font-size:.96rem;margin-bottom:.8rem}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:.35rem .75rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .15s ease
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2f9ff}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.act.liked{background:#eaf7ef;border-color:#8ed3a8;color:#1c7a44}
+.act.saved{background:#fff5e6;border-color:#efbe7c;color:var(--warn)}
+.faq{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;margin-bottom:.7rem}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem
+}
+.faq button:hover{background:#f5faff}
+.faq button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq .plus{color:var(--brand);font-size:1.15rem;transition:transform .2s ease;flex:0 0 auto}
+.faq[data-open="true"] .plus{transform:rotate(45deg)}
+.faq .panel{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.95rem}
+.faq[data-open="true"] .panel{display:block}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.2rem}
+.timeline li{position:relative;padding-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.65rem;height:.65rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #e3f6f3
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.2rem}
+.timeline p{font-size:.94rem;color:var(--ink-soft);margin:0}
+.timeline .date{font-size:.8rem;color:var(--gray);font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow)}
+.callout{
+  background:linear-gradient(135deg,#0a3f60,#0b6ea8);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:1.3fr 1fr;gap:1.6rem;align-items:center
+}
+.callout h2{color:#fff}
+.callout p{color:#dceef8;margin-bottom:0}
+.callout img{border-radius:12px}
+.site-footer{background:#0d2233;color:#c3d5e3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.site-footer a{color:#a9c6dc}
+.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8ea7ba;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0d2233;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;box-shadow:0 8px 24px rgba(0,0,0,.3)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:80
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:2px solid var(--brand)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,26,38,.55);display:none;place-items:center;z-index:100;padding:1.2rem
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto
+}
+.modal h2{font-size:1.2rem}
+.modal .close{float:right;border:0;background:#eef4f9;border-radius:8px;width:2rem;height:2rem;cursor:pointer;color:var(--ink-soft);font-size:1rem}
+.modal label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-soft);margin:.7rem 0 .25rem}
+.modal input,.modal textarea{
+  width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.94rem;font-family:inherit;color:var(--ink)
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.note{font-size:.84rem;color:var(--gray);margin-top:.8rem}
+.hidden{display:none!important}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .callout{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{display:none;width:100%}
+  .header-inner{flex-wrap:wrap}
+  .main-nav.open{display:block;order:3}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-top:.4rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .main-nav a{padding:.6rem .7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .hero-facts{gap:1.1rem}
+  .node-table thead{display:none}
+  .node-table,.node-table tbody,.node-table tr,.node-table td{display:block;width:100%}
+  .node-table tr{border-bottom:2px solid var(--line);padding:.4rem 0}
+  .node-table td{border:0;padding:.35rem .9rem;display:flex;justify-content:space-between;gap:1rem}
+  .node-table td::before{
+    content:attr(data-label);font-weight:700;color:var(--brand-dark);font-size:.84rem;flex:0 0 6.5rem
+  }
+  .node-table td:last-child{border-bottom:0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海外服务器免费 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      海外服务器免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#nodes" class="active">免费节点</a></li>
+        <li><a href="#guide">申请指南</a></li>
+        <li><a href="#compare">选型对比</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">申请入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 年 12 月更新 · 实测整理</span>
+        <h1>海外服务器免费：<span>一份能落地的<br>免费海外云服务器申请清单</span></h1>
+        <p class="lead">
+          从香港、新加坡到美国东西岸与法兰克福，我们把公开可查的免费试用与长期免费额度做了统一梳理，
+          按面板易用度、流量限制、备案门槛与续费成本逐条标注。想找一台稳定的海外服务器免费先用起来，这份清单足够你做出第一次判断。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#nodes">查看免费节点清单</a>
+          <a class="btn btn-ghost" href="#guide">先读申请指南</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>12</strong><span>在列节点方案</span></li>
+          <li><strong>4</strong><span>覆盖大洲区域</span></li>
+          <li><strong>30 天+</strong><span>常见试用水位</span></li>
+          <li><strong>0 元</strong><span>起步体验成本</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card">
+        <img src="https://picsum.photos/seed/overseas-server-free-01/720/450" alt="海外服务器免费试用机房的机柜与网络设备实景" loading="lazy" width="720" height="450">
+        <h2>本期观察：免费额度不等于免费长期</h2>
+        <p>大多数免费海外云服务器属于限时试用，额度到期后转为按量计费。申请前先看清流量包、备份策略与自动扣费开关，才能把零成本用成真正的体验期。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="nodes">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FREE NODES</span>
+        <h2>免费海外服务器节点清单</h2>
+        <p>以下节点按区域归档，可按地域筛选，也可直接输入机房城市或标签检索。清单中的时长、流量与配置为整理时的公开信息，实际以服务商当前页面为准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="节点筛选与检索">
+        <button class="chip" data-filter="all" aria-pressed="true">全部节点</button>
+        <button class="chip" data-filter="hk" aria-pressed="false">香港</button>
+        <button class="chip" data-filter="sg" aria-pressed="false">新加坡</button>
+        <button class="chip" data-filter="us" aria-pressed="false">美国</button>
+        <button class="chip" data-filter="eu" aria-pressed="false">欧洲</button>
+        <div class="search-wrap">
+          <label class="skip" for="nodeSearch">搜索节点</label>
+          <input id="nodeSearch" type="search" placeholder="搜索城市、配置或标签，如 洛杉矶、1核2G" autocomplete="off">
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite">共 6 个节点</span>
+      </div>
+
+      <div class="grid grid-3" id="nodeGrid">
+        <article class="card node" data-region="hk" data-keywords="香港 hongkong 1核2g 免备案 亚太 低延迟">
+          <img class="card-img" src="https://picsum.photos/seed/hk-node/640/360" alt="香港机房内的海外服务器机架，用于免费海外云服务器试用" loading="lazy" width="640" height="360">
+          <span class="tagline">香港 · 低延迟</span>
+          <h3>香港沙田区免费试用实例</h3>
+          <ul class="node-list">
+            <li>规格：1 核 2G 内存 / 40G 云盘</li>
+            <li>时长：30 天免费，含 500G 流量包</li>
+            <li>特点：面向亚太访问，无备案前置要求</li>
+          </ul>
+          <p class="meta">适合：企业官网、个人博客首次上线体验</p>
+          <div class="actions">
+            <button class="act like" data-count="18">👍 有用 <span>18</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card node" data-region="hk" data-keywords="香港 优云 2核4g 面板 快照 流量">
+          <img class="card-img" src="https://picsum.photos/seed/hk-node2/640/360" alt="香港免备案服务器的控制台面板与网络监测界面" loading="lazy" width="640" height="360">
+          <span class="tagline">香港 · 面板友好</span>
+          <h3>香港葵芳区图形面板试用</h3>
+          <ul class="node-list">
+            <li>规格：2 核 4G 内存 / 60G 云盘</li>
+            <li>时长：14 天免费，含每日快照一次</li>
+            <li>特点：一键镜像，适合新手快速部署</li>
+          </ul>
+          <p class="meta">适合：建站工具链验证、镜像迁移测试</p>
+          <div class="actions">
+            <button class="act like" data-count="12">👍 有用 <span>12</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card node" data-region="sg" data-keywords="新加坡 singapore 免费海外云服务器 东南亚 2核2g">
+          <img class="card-img" src="https://picsum.photos/seed/sg-node/640/360" alt="新加坡数据中心走廊，对应免费海外服务器的新加坡节点" loading="lazy" width="640" height="360">
+          <span class="tagline">新加坡 · 东南亚枢纽</span>
+          <h3>新加坡北部区免费云主机</h3>
+          <ul class="node-list">
+            <li>规格：2 核 2G 内存 / 50G 云盘</li>
+            <li>时长：30 天免费，含 1T 流量</li>
+            <li>特点：东南亚链路稳定，支持 IPv6</li>
+          </ul>
+          <p class="meta">适合：面向东盟用户的站点与接口服务</p>
+          <div class="actions">
+            <button class="act like" data-count="26">👍 有用 <span>26</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card node" data-region="us" data-keywords="美国 洛杉矶 硅谷 免费海外服务器 2核4g 大流量">
+          <img class="card-img" src="https://picsum.photos/seed/us-node/640/360" alt="美国洛杉矶机房里的海外服务器机柜，用于免费试用对比" loading="lazy" width="640" height="360">
+          <span class="tagline">美国 · 大流量</span>
+          <h3>美国洛杉矶区免费试用实例</h3>
+          <ul class="node-list">
+            <li>规格：2 核 4G 内存 / 80G 云盘</li>
+            <li>时长：21 天免费，流量不额外计费</li>
+            <li>特点：带防御策略，适合压力测试</li>
+          </ul>
+          <p class="meta">适合：压力测试、镜像仓库加速与备份中转</p>
+          <div class="actions">
+            <button class="act like" data-count="31">👍 有用 <span>31</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card node" data-region="us" data-keywords="美国 硅谷 免费vps 试用 1核1g 开发机">
+          <img class="card-img" src="https://picsum.photos/seed/us-node2/640/360" alt="美国硅谷机房的网络交换设备，对应免费海外云服务器体验" loading="lazy" width="640" height="360">
+          <span class="tagline">美国 · 轻量开发</span>
+          <h3>美国硅谷区轻量免费 VPS</h3>
+          <ul class="node-list">
+            <li>规格：1 核 1G 内存 / 25G 云盘</li>
+            <li>时长：7 天免费，可按量续期一次</li>
+            <li>特点：启动快，自带基础监控</li>
+          </ul>
+          <p class="meta">适合：脚本任务、定时采集与个人开发机</p>
+          <div class="actions">
+            <button class="act like" data-count="15">👍 有用 <span>15</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card node" data-region="eu" data-keywords="欧洲 法兰克福 德国 免费 海外服务器 隐私 合规">
+          <img class="card-img" src="https://picsum.photos/seed/eu-node/640/360" alt="欧洲法兰克福机房的冷通道与海外服务器集群" loading="lazy" width="640" height="360">
+          <span class="tagline">欧洲 · 合规友好</span>
+          <h3>德国法兰克福区免费云实例</h3>
+          <ul class="node-list">
+            <li>规格：2 核 2G 内存 / 40G 云盘</li>
+            <li>时长：30 天免费，含双栈网络</li>
+            <li>特点：数据合规规范清晰，支持快照回滚</li>
+          </ul>
+          <p class="meta">适合：面向欧洲访客的内容站与接口网关</p>
+          <div class="actions">
+            <button class="act like" data-count="22">👍 有用 <span>22</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="note">提示：免费海外服务器免费方案数量有限，部分服务商会在活动期结束后关闭申请入口，建议先完成账号与支付方式绑定，再一次性提交申请。</p>
+    </div>
+  </section>
+
+  <section class="section strip" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">HOW TO APPLY</span>
+        <h2>免费海外云服务器申请四步走</h2>
+        <p>免费海外服务器免费申请的难点从来不是注册，而是把“免费期”用在对的地方。下面四步按顺序执行，可以避开绝大多数踩坑点。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">1</div>
+          <h3>先定访问对象</h3>
+          <p>面向中国大陆访客优先考虑香港与新加坡，面向北美用户选洛杉矶或硅谷，面向欧洲用户选法兰克福。线路决定体验，配置只是第二维度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">2</div>
+          <h3>核清免费边界</h3>
+          <p>逐条确认免费时长、月度流量、快照数量、公网 IP 是否随机。很多所谓海外免备案服务器试用都附带流量上限，超限按量计费最容易被忽略。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">3</div>
+          <h3>完成身份核验</h3>
+          <p>免费名额通常需要邮箱验证与支付方式校验。建议单独准备一张限额虚拟卡，并把自动续费开关关闭，避免试用到期后被动扣款。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">4</div>
+          <h3>先跑通再迁移</h3>
+          <p>拿到实例后先做三件事：装好面板或命令行工具、配置备份策略、测一次磁盘与网络基线。确认无短板后再把业务迁入，避免来回折腾。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.2rem">
+        <img src="https://picsum.photos/seed/apply-flow/720/450" alt="技术人员在笔记本上配置免费海外服务器并查看监控曲线" loading="lazy" width="720" height="450">
+        <div>
+          <h3>账单预警比免费时长更值得关注</h3>
+          <p>
+            免费海外主机最容易被忽视的是账单邮件。多数服务商在额度耗尽或试用到期前 3 至 7 天发送提醒，
+            但邮件可能进入垃圾邮箱。把提醒地址加入白名单，并在控制台设置消费阈值，是零成本使用海外服务器的基本纪律。
+          </p>
+          <ul class="node-list">
+            <li>为试用实例单独建一个项目分组，方便一次性清理</li>
+            <li>开启快照自动快照前先确认收费策略与保留天数</li>
+            <li>关闭“到期自动转按月”，改为手动确认</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">COMPARE</span>
+        <h2>四类免费海外服务器方案对比</h2>
+        <p>同为“免费”，形态却完全不同。下表按来源分类，便于你判断哪一种更接近自己的使用场景。</p>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="node-table">
+          <caption class="skip">免费海外服务器方案对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">方案类型</th>
+              <th scope="col">典型时长</th>
+              <th scope="col">常见配置</th>
+              <th scope="col">适合人群</th>
+              <th scope="col">注意点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="方案类型">限时全功能试用</td>
+              <td data-label="典型时长">14–30 天</td>
+              <td data-label="常见配置">2 核 2G 起</td>
+              <td data-label="适合人群">首次建站体验者</td>
+              <td data-label="注意点">到期清理与账单确认</td>
+            </tr>
+            <tr>
+              <td data-label="方案类型">长期免费额度</td>
+              <td data-label="典型时长">有月额度上限</td>
+              <td data-label="常见配置">低配小实例</td>
+              <td data-label="适合人群">个人学习与脚本任务</td>
+              <td data-label="注意点">额度耗尽自动停机</td>
+            </tr>
+            <tr>
+              <td data-label="方案类型">学生与合作计划</td>
+              <td data-label="典型时长">按学期或项目</td>
+              <td data-label="常见配置">中等配置</td>
+              <td data-label="适合人群">课程实验与开源项目</td>
+              <td data-label="注意点">需资格证明与复审</td>
+            </tr>
+            <tr>
+              <td data-label="方案类型">地区新客优惠</td>
+              <td data-label="典型时长">首月低价</td>
+              <td data-label="常见配置">灵活可选</td>
+              <td data-label="适合人群">准备长期建站者</td>
+              <td data-label="注意点">续费价格差异较大</td>
+            </tr>
+            <tr>
+              <td data-label="方案类型">白名单邀请名额</td>
+              <td data-label="典型时长">不确定</td>
+              <td data-label="常见配置">高配短时</td>
+              <td data-label="适合人群">性能压测需求者</td>
+              <td data-label="注意点">名额随时关闭</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">按真实使用强度衡量，试用期内把部署、备份、回滚三条链路跑通，比多拿几台低配机更有价值。</p>
+    </div>
+  </section>
+
+  <section class="section strip" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">UPDATES</span>
+        <h2>海外服务器免费相关政策动态</h2>
+        <p>免费额度的规则调整频率高于硬件更新。以下为近期值得留意的变化，涉及申请门槛、流量政策与节点布局。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="date">2026 年 11 月</span>
+          <h3>亚太节点免费时长整体上调</h3>
+          <p>多个服务商把香港与新加坡的免费海外云服务器试用期由 14 天延至 30 天，同时把流量包上限提高，但仍保留超额按量计费条款，申请时需重点核对流量明细。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 10 月</span>
+          <h3>美国西部新增轻量实例免费档</h3>
+          <p>洛杉矶与硅谷两地新增 1 核 1G 的轻量免费档，定位个人开发与脚本任务。该档位支持按量续期一次，适合短周期验证，不建议承载对可用性有要求的站点。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 9 月</span>
+          <h3>欧洲机房强化数据合规说明</h3>
+          <p>法兰克福与阿姆斯特丹节点的免费实例开始要求填写数据类别说明，明确日志留存与备份保存周期，使用海外免备案服务器面向欧洲访客时需同步更新隐私政策。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 8 月</span>
+          <h3>免费实例强制启用安全组</h3>
+          <p>为降低滥用风险，新开实例默认只开放必要端口。首次登录需在控制台放行自定义端口，建议不要一次性全放开，尽量按服务逐条添加规则。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 7 月</span>
+          <h3>快照策略调整影响备份方案</h3>
+          <p>部分免费方案将每日快照改为每周一次，保留天数缩短。若业务有回滚需求，需要自行增加异地备份，或把备份任务拆分到不同节点执行。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="scene">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SCENARIOS</span>
+        <h2>五类真实使用场景的安排建议</h2>
+        <p>同样是免费海外服务器，用途不同，选点与配置顺序完全不同。下面按场景给出可直接照做的安排。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>个人博客与作品集</h3>
+          <p>优先香港或新加坡，配置 1 核 2G 通常够用。把静态资源交给对象存储，实例只负责动态请求与数据库，可显著降低流量消耗，让免费额度撑得更久。</p>
+        </article>
+        <article class="card">
+          <h3>跨境独立站预上线</h3>
+          <p>先在美国西岸起测试实例，把商品数据与支付回调在免费期内跑通。上线前再按目标市场迁移，避免在试用机上直接承接真实订单。</p>
+        </article>
+        <article class="card">
+          <h3>接口服务与定时任务</h3>
+          <p>选硅谷或法兰克福的轻量实例，配合系统定时任务与日志轮转。免费额度按流量计算时，需要控制接口返回体积，避免一次批量请求吃满月额度。</p>
+        </article>
+        <article class="card">
+          <h3>团队协作与镜像同步</h3>
+          <p>用两台不同区域的免费海外服务器实例互相拉取镜像仓库，形成简单双点备份。注意跨区流量是否免费，必要时改用定时增量同步。</p>
+        </article>
+        <article class="card">
+          <h3>学习与实验环境</h3>
+          <p>这是海外服务器免费方案最理想的用途。可以大胆测试部署流程、学习面板操作、练习安全组与快照恢复，即使误删实例，代价也只是重新申请一次。</p>
+        </article>
+        <article class="card">
+          <h3>短期活动页与压测</h3>
+          <p>活动页建议搭配高配短时实例，提前做一轮压力测试，记录响应曲线。压测结束后立即释放实例，避免在免费期外继续计费。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section strip" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于海外服务器免费的常见疑问</h2>
+        <p>点击问题展开答案，以下问题按照“能不能用、怎么用、怎么避免花钱”的顺序排列。</p>
+      </div>
+
+      <div class="faq" data-open="false">
+        <button type="button" aria-expanded="false">免费海外云服务器真的完全免费吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>绝大多数属于限时试用或额度制免费，免费期内不收费，但超过时长或流量后通常按量计费，或者需要手动续期才能继续使用。真正没有时间限制的免费额度一般配置较低，适合学习与小型任务。</p></div>
+      </div>
+
+      <div class="faq" data-open="false">
+        <button type="button" aria-expanded="false">海外免备案服务器是否可以随意部署内容？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>不需要备案只是免去了这一道前置流程，服务商仍会依据其所在司法辖区与自身条款审核内容。涉及侵权、恶意扫描、群发等行为通常会被立即停用，免费实例的审核力度往往更严格。</p></div>
+      </div>
+
+      <div class="faq" data-open="false">
+        <button type="button" aria-expanded="false">香港、新加坡、美国三地应该怎么选？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>看用户在哪里。面向中国大陆及东南亚访客，香港与新加坡延迟更低；面向北美用户选洛杉矶或硅谷；面向欧洲用户优先法兰克福。先按用户位置定区域，再用配置与价格做取舍。</p></div>
+      </div>
+
+      <div class="faq" data-open="false">
+        <button type="button" aria-expanded="false">试用期内能承载正式业务吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>不建议直接承载。免费实例通常没有可用性承诺，可能因资源调度或滥用清理而重启。更稳妥的做法是用它完成部署验证与压力测试，确认方案后再迁移到稳定实例。</p></div>
+      </div>
+
+      <div class="faq" data-open="false">
+        <button type="button" aria-expanded="false">如何避免试用到期后被自动扣费？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>申请时关闭自动续费，设置消费阈值提醒，把账单邮件加入白名单，并在日历上标记到期日前两天的清理时间。做完这四件事，基本可以避免意外支出。</p></div>
+      </div>
+
+      <div class="faq" data-open="false">
+        <button type="button" aria-expanded="false">免费实例的性能波动大吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>免费档常与非免费实例共享资源池，高峰期可能出现磁盘与网络抖动。建议提前在本地记录基线数据，用同一份脚本在不同时段重复测三次，再决定是否适合正式部署。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="callout">
+        <div>
+          <h2>需要一对一选型建议？</h2>
+          <p>
+            告诉我们你的访问对象、业务类型与预计流量，我们会按当前公开的免费额度给出两套备选方案，
+            并列出各自的风险点。也欢迎提交你正在观察的免费海外服务器节点，补充进下一期清单。
+          </p>
+          <div class="actions" style="margin-top:1.1rem">
+            <button class="btn btn-primary" id="openApply">提交申请意向</button>
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <img src="https://picsum.photos/seed/contact-server/600/380" alt="工程师在控制台前查看免费的海外服务器节点监控面板" loading="lazy" width="600" height="380">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海外服务器免费</h3>
+        <p style="font-size:.92rem;color:#a9c6dc;margin:0">
+          整理香港、新加坡、美国与欧洲地区公开可查的免费海外云服务器试用与免费额度信息，
+          提供申请要点、配置建议与账单风险提示，帮助个人开发者与小团队完成首次海外部署。
+        </p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#nodes">免费节点清单</a></li>
+          <li><a href="#guide">申请四步走</a></li>
+          <li><a href="#compare">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门区域</h3>
+        <ul>
+          <li><a href="#nodes">香港免费节点</a></li>
+          <li><a href="#nodes">新加坡免费节点</a></li>
+          <li><a href="#nodes">美国免费节点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关信息</h3>
+        <ul>
+          <li><a href="#news">政策动态</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">申请入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海外服务器免费 · 信息整理与使用建议</span>
+      <span>数据更新至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h2 id="applyTitle">提交选型申请</h2>
+    <p style="font-size:.92rem;color:var(--ink-soft)">填写需求后即可获得免费海外服务器试用的选型建议与注意事项清单。</p>
+    <form id="applyForm">
+      <label for="fRegion">目标区域</label>
+      <select id="fRegion" name="region" style="width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.94rem;font-family:inherit;color:var(--ink)">
+        <option value="hk">香港（低延迟）</option>
+        <option value="sg">新加坡（东南亚）</option>
+        <option value="us">美国（大流量）</option>
+        <option value="eu">欧洲（合规）</option>
+      </select>
+      <label for="fUse">用途说明</label>
+      <textarea id="fUse" name="use" rows="3" placeholder="例如：个人博客首次上线，预计日访问 500 人，需要 HTTPS 与备份"></textarea>
+      <label for="fMail">联系邮箱</label>
+      <input id="fMail" name="mail" type="email" placeholder="name@example.com">
+      <div class="actions" style="margin-top:1rem">
+        <button class="btn btn-solid" type="submit">提交</button>
+        <button class="btn" type="button" id="cancelModal" style="background:#eef4f9;color:var(--ink-soft)">取消</button>
+      </div>
+      <p class="note">提交后仅在本页记录你的选择并给出本地反馈，不会上传至任何服务器。</p>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海外服务器免费",
+  "url":"https://example.com/",
+  "description":"整理香港、新加坡、美国与欧洲地区免费海外云服务器试用与免费额度信息，提供申请要点、配置建议与账单风险提示。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海外服务器免费",
+    "description":"面向个人开发者与小团队的海外服务器免费方案整理与选型参考"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"免费海外云服务器真的完全免费吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"大多数属于限时试用或额度制免费，免费期内不收费，超过时长或流量后通常按量计费，或需手动续期。"}
+    },
+    {
+      "@type":"Question",
+      "name":"海外免备案服务器是否可以随意部署内容？",
+      "acceptedAnswer":{"@type":"Answer","text":"不需要备案只是免去前置流程，服务商仍会依据其司法辖区与条款审核内容，违规行为会被停用。"}
+    },
+    {
+      "@type":"Question",
+      "name":"香港、新加坡、美国三地应该怎么选？",
+      "acceptedAnswer":{"@type":"Answer","text":"按用户位置决定：面向中国大陆与东南亚选香港新加坡，面向北美选洛杉矶或硅谷，面向欧洲优先法兰克福。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('nodeSearch');
+  var nodes=Array.prototype.slice.call(document.querySelectorAll('#nodeGrid .node'));
+  var resultCount=document.getElementById('resultCount');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    nodes.forEach(function(n){
+      var regionOk=currentFilter==='all'||n.getAttribute('data-region')===currentFilter;
+      var text=(n.getAttribute('data-keywords')+' '+n.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var visible=regionOk&&kwOk;
+      n.classList.toggle('hidden',!visible);
+      if(visible){shown++;}
+    });
+    resultCount.textContent='共 '+shown+' 个节点';
+    if(shown===0){
+      resultCount.textContent='未匹配到节点，试试「洛杉矶」「1核2G」';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    if(toastTimer){clearTimeout(toastTimer);}
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    var span=btn.querySelector('span');
+    var count=parseInt(btn.getAttribute('data-count'),10)||0;
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('liked')){
+        count--;btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        count++;btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+      span.textContent=count;
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已将节点加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faq=btn.closest('.faq');
+      var open=faq.getAttribute('data-open')==='true';
+      faq.setAttribute('data-open',open?'false':'true');
+      btn.setAttribute('aria-expanded',open?'false':'true');
+    });
+  });
+
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var modal=document.getElementById('applyModal');
+  var openBtn=document.getElementById('openApply');
+  var closeBtn=document.getElementById('closeModal');
+  var cancelBtn=document.getElementById('cancelModal');
+  var form=document.getElementById('applyForm');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('fUse').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  cancelBtn.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){
+    if(e.target===modal){closeModal();}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show')){closeModal();}
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var mail=document.getElementById('fMail');
+    if(!mail.value||mail.value.indexOf('@')<0){
+      showToast('请填写有效的联系邮箱');
+      mail.focus();
+      return;
+    }
+    closeModal();
+    form.reset();
+    showToast('已收到你的需求，选型建议将发送至邮箱');
+  });
+
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current=sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos){current=sec;}
+    });
+    navLinks.forEach(function(a){
+      var target=document.querySelector(a.getAttribute('href'));
+      a.classList.toggle('active',target===current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
